@@ -1,0 +1,5 @@
+{
+  "name": "Semantix Explorer",
+  "description": "A high-end analytical dashboard for exploring market semantic matching, vector embeddings, and preference-based recommendation tools powered by Gemini Flash Lite.",
+  "requestFramePermissions": []
+}
